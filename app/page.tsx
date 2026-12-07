@@ -257,7 +257,7 @@ export default function Home() {
               connection. Get to know the Renascent grounds and the people
               committed to providing care with dignity.
             </p>
-            <a className="text-link" href="#contact">
+            <a className="text-link" href="/contact">
               Talk with our team <ArrowIcon />
             </a>
             <div className="center-detail">
@@ -289,58 +289,6 @@ export default function Home() {
           <a className="button button-navy" href="#services">
             See our services <ArrowIcon />
           </a>
-        </section>
-
-        <section className="contact-section" id="contact">
-          <div className="contact-copy">
-            <span className="section-index">WE&apos;RE HERE TO LISTEN</span>
-            <h2>
-              Let&apos;s talk about
-              <br />
-              <em>what comes next.</em>
-            </h2>
-            <p>
-              Have a question about care or getting started? Call or email
-              Renascent and take the first step at your own pace.
-            </p>
-            <a className="contact-phone" href="tel:0941776060">
-              <span className="phone-icon" aria-hidden="true">
-                +
-              </span>
-              <span>
-                <span>Call Renascent</span>
-                <strong>09 41 77 60 60</strong>
-              </span>
-              <ArrowIcon />
-            </a>
-            <a
-              className="contact-email"
-              href="mailto:renascentrehabcenter@gmail.com"
-            >
-              renascentrehabcenter@gmail.com
-            </a>
-            {/* <a
-              className="map-link"
-              href="https://www.google.com/maps/place/Renascent+Mental+Health+and+Rehabilitation+Center/@9.0632677,38.894554,17z/data=!3m1!4b1!4m6!3m5!1s0x164b9116d5045cb3:0xf8293bb1c6e4d1e7!8m2!3d9.0632677!4d38.8971289!16s%2Fg%2F11s8q038zw?hl=en-US&entry=ttu"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Get directions on Google Maps <ArrowIcon />
-            </a> */}
-            <a className="founder-link" href="/founder">
-              Read a message from our founder <ArrowIcon />
-            </a>
-          </div>
-          <div className="directions-card">
-            <iframe
-              className="map-embed"
-              src="https://maps.google.com/maps?q=9.0632677%2C38.8971289&z=17&output=embed"
-              title="Interactive map to Renascent Mental Health and Rehabilitation Center"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-          </div>
         </section>
 
         <section className="photo-footer">

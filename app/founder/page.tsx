@@ -37,7 +37,7 @@ export default function FounderPage() {
       <main>
         <section className="founder-hero">
           <div className="founder-hero-copy">
-            <Link className="founder-back-link" href="/#contact">
+            <Link className="founder-back-link" href="/">
               <span aria-hidden="true">←</span> Back to Renascent
             </Link>
             <span className="section-index">A MESSAGE FROM OUR FOUNDER</span>
@@ -53,7 +53,9 @@ export default function FounderPage() {
             <div className="founder-signature">
               <span>Professor Solomon Teferra, MD, PhD</span>
               <span>Consultant Psychiatrist &amp; Addiction Psychiatrist</span>
-              <span>Founder, Renascent Rehab Center</span>
+              <span>
+                Founder, Renascent Mental Health and Rehabilitation Center
+              </span>
             </div>
           </div>
           <div className="founder-hero-photos">
@@ -79,8 +81,7 @@ export default function FounderPage() {
               to the fullest version of oneself.
             </p>
             <blockquote>
-              &ldquo;The true meaning of rehabilitation is
-              restoration.&rdquo;
+              &ldquo;The true meaning of rehabilitation is restoration.&rdquo;
             </blockquote>
             <p>
               A person&apos;s wellbeing is connected across body, mind, social
@@ -114,7 +115,7 @@ export default function FounderPage() {
             <br />
             you find a next step.
           </h2>
-          <Link className="button button-gold" href="/#contact">
+          <Link className="button button-gold" href="/contact">
             Contact Renascent <span aria-hidden="true">↗</span>
           </Link>
         </section>

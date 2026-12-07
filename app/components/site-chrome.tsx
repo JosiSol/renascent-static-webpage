@@ -1,19 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-function ArrowIcon() {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 16 16"
-      fill="none"
-      className="arrow-icon"
-    >
-      <path d="M3.25 12.75 12.5 3.5M4 3.5h8.5V12" />
-    </svg>
-  );
-}
-
 export function SiteHeader({ home = false }: { home?: boolean }) {
   const sectionLink = (id: string) => (home ? `#${id}` : `/#${id}`);
 
@@ -41,10 +28,9 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
         <Link href={sectionLink("approach")}>Our approach</Link>
         <Link href={sectionLink("services")}>Services</Link>
         <Link href={sectionLink("center")}>Our center</Link>
+        <Link href="/founder">Our founder</Link>
+        <Link href="/contact">Contact us</Link>
       </nav>
-      <Link className="header-link" href={sectionLink("contact")}>
-        Find your next step <ArrowIcon />
-      </Link>
     </header>
   );
 }
